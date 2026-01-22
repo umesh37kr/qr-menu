@@ -1,0 +1,90 @@
+{
+  "restaurantName": "Bhoomiq Restaurant",
+  "categories": [
+    {
+      "id": "starters",
+      "name": "Starters",
+      "items": [
+        { "name": "Paneer Tikka", "price": 220, "type": "veg" },
+        { "name": "Hara Bhara Kebab", "price": 200, "type": "veg" },
+        { "name": "Veg Pakora", "price": 150, "type": "veg" },
+        { "name": "Crispy Corn", "price": 180, "type": "veg" },
+        { "name": "Chicken Tikka", "price": 280, "type": "non-veg" },
+        { "name": "Chicken Pakora", "price": 260, "type": "non-veg" },
+        { "name": "Fish Finger", "price": 320, "type": "non-veg" }
+      ]
+    },
+    {
+      "id": "main-course-veg",
+      "name": "Main Course (Veg)",
+      "items": [
+        { "name": "Dal Fry", "price": 180, "type": "veg" },
+        { "name": "Dal Tadka", "price": 200, "type": "veg" },
+        { "name": "Paneer Butter Masala", "price": 260, "type": "veg" },
+        { "name": "Shahi Paneer", "price": 270, "type": "veg" },
+        { "name": "Mix Veg", "price": 220, "type": "veg" },
+        { "name": "Aloo Gobi", "price": 210, "type": "veg" },
+        { "name": "Kadai Mushroom", "price": 240, "type": "veg" }
+      ]
+    },
+    {
+      "id": "main-course-non-veg",
+      "name": "Main Course (Non-Veg)",
+      "items": [
+        { "name": "Butter Chicken", "price": 320, "type": "non-veg" },
+        { "name": "Chicken Curry", "price": 280, "type": "non-veg" },
+        { "name": "Kadai Chicken", "price": 300, "type": "non-veg" },
+        { "name": "Chicken Handi", "price": 340, "type": "non-veg" },
+        { "name": "Mutton Curry", "price": 420, "type": "non-veg" },
+        { "name": "Egg Curry", "price": 220, "type": "non-veg" }
+      ]
+    },
+    {
+      "id": "breads",
+      "name": "Indian Breads",
+      "items": [
+        { "name": "Tandoori Roti", "price": 20, "type": "veg" },
+        { "name": "Butter Roti", "price": 25, "type": "veg" },
+        { "name": "Plain Naan", "price": 50, "type": "veg" },
+        { "name": "Butter Naan", "price": 60, "type": "veg" },
+        { "name": "Garlic Naan", "price": 70, "type": "veg" },
+        { "name": "Lachha Paratha", "price": 60, "type": "veg" }
+      ]
+    },
+    {
+      "id": "rice",
+      "name": "Rice & Biryani",
+      "items": [
+        { "name": "Steam Rice", "price": 120, "type": "veg" },
+        { "name": "Jeera Rice", "price": 150, "type": "veg" },
+        { "name": "Veg Pulao", "price": 180, "type": "veg" },
+        { "name": "Veg Biryani", "price": 220, "type": "veg" },
+        { "name": "Chicken Biryani", "price": 280, "type": "non-veg" },
+        { "name": "Egg Biryani", "price": 240, "type": "non-veg" }
+      ]
+    },
+    {
+      "id": "snacks",
+      "name": "Snacks & Fast Food",
+      "items": [
+        { "name": "Veg Sandwich", "price": 120, "type": "veg" },
+        { "name": "Veg Burger", "price": 140, "type": "veg" },
+        { "name": "French Fries", "price": 110, "type": "veg" },
+        { "name": "Chicken Burger", "price": 180, "type": "non-veg" },
+        { "name": "Chicken Roll", "price": 160, "type": "non-veg" }
+      ]
+    },
+    {
+      "id": "beverages",
+      "name": "Beverages",
+      "items": [
+        { "name": "Mineral Water", "price": 20, "type": "veg" },
+        { "name": "Cold Drink", "price": 40, "type": "veg" },
+        { "name": "Sweet Lassi", "price": 80, "type": "veg" },
+        { "name": "Masala Chaas", "price": 60, "type": "veg" },
+        { "name": "Tea", "price": 30, "type": "veg" },
+        { "name": "Coffee", "price": 40, "type": "veg" }
+      ]
+    }
+  ]
+}
