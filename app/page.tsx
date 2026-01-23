@@ -28,7 +28,7 @@ export default function Home() {
 
   return (
     <main className="min-h-screen bg-gray-100 p-4 max-w-xl mx-auto">
-      <h1 className="text-3xl font-bold text-center mb-4">
+      <h1 className="text-3xl text-neutral-700 font-bold text-center mb-4">
         🍽 {menuData.restaurantName}
       </h1>
 
@@ -49,7 +49,9 @@ export default function Home() {
             onClick={() => setFilter(type as any)}
             className={`flex-1 py-2 rounded-lg border text-sm font-medium
               ${
-                filter === type ? "bg-black text-white" : "bg-white text-black"
+                filter === type
+                  ? "bg-gray-800 text-white"
+                  : "bg-white text-gray-900"
               }`}
           >
             {type === "all" ? "All" : type === "veg" ? "🟢 Veg" : "🔴 Non-Veg"}
